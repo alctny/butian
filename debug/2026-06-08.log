@@ -1,0 +1,4 @@
+{"time":"2026-06-08T23:16:54.636741+08:00","level":"INFO","msg":"連接數據庫成功"}
+{"time":"2026-06-08T23:16:54.668872+08:00","level":"INFO","msg":"","dbVersion":"Microsoft SQL Server 2022 (RTM) - 16.0.1000.6 (X64) \n\tOct  8 2022 05:58:25 \n\tCopyright (C) 2022 Microsoft Corporation\n\tDeveloper Edition (64-bit) on Windows Server 2019 Datacenter 10.0 <X64> (Build 17763: ) (Hypervisor)\n"}
+{"time":"2026-06-08T23:16:54.703692+08:00","level":"INFO","msg":"","dbName":"master"}
+{"time":"2026-06-08T23:16:54.704498+08:00","level":"INFO","msg":"啓動成功"}
